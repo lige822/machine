@@ -1,0 +1,17 @@
+﻿dataset,train_accuracy,test_accuracy,depth,leaves,stage,model,parameters
+iris,0.9809523809523809,0.9777777777777777,3,5,三配置对比,限制深度 CART,"criterion=gini, max_depth=3"
+iris,0.9809523809523809,0.9777777777777777,3,5,预剪枝,最优预剪枝模型,"max_depth=3, min_samples_split=3"
+iris,0.9809523809523809,0.9333333333333333,3,4,后剪枝,最优后剪枝模型,ccp_alpha=0.00899471
+iris,1.0,0.9333333333333333,5,8,裸树,CART 默认基尼,"criterion=gini, max_depth=None, min_samples_split=2"
+iris,1.0,0.9111111111111111,5,8,三算法对比,C4.5,"criterion=gain_ratio, max_depth=None"
+iris,1.0,0.9111111111111111,5,8,三算法对比,CART,"criterion=gini, max_depth=None"
+iris,1.0,0.9111111111111111,6,8,三算法对比,ID3,"criterion=information_gain, max_depth=None"
+iris,0.9714285714285714,0.8888888888888888,3,5,三配置对比,叶节点约束 CART,"criterion=gini, min_samples_leaf=5"
+wine,1.0,0.9814814814814815,4,8,三算法对比,CART,"criterion=gini, max_depth=None"
+wine,0.967741935483871,0.9629629629629629,3,4,后剪枝,最优后剪枝模型,ccp_alpha=0.01565465
+wine,0.967741935483871,0.9629629629629629,3,6,三配置对比,叶节点约束 CART,"criterion=gini, min_samples_leaf=5"
+wine,0.9919354838709677,0.9629629629629629,3,7,三配置对比,限制深度 CART,"criterion=gini, max_depth=3"
+wine,0.9919354838709677,0.9629629629629629,3,7,预剪枝,最优预剪枝模型,"max_depth=3, min_samples_split=8"
+wine,1.0,0.9629629629629629,4,8,裸树,CART 默认基尼,"criterion=gini, max_depth=None, min_samples_split=2"
+wine,1.0,0.9444444444444444,3,6,三算法对比,C4.5,"criterion=gain_ratio, max_depth=None"
+wine,1.0,0.9074074074074074,3,6,三算法对比,ID3,"criterion=information_gain, max_depth=None"

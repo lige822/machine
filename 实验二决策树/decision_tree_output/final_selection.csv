@@ -1,0 +1,3 @@
+﻿dataset,train_accuracy,test_accuracy,depth,leaves,stage,model,parameters
+iris,0.9809523809523809,0.9777777777777777,3,5,三配置对比,限制深度 CART,"criterion=gini, max_depth=3"
+wine,1.0,0.9814814814814815,4,8,三算法对比,CART,"criterion=gini, max_depth=None"
